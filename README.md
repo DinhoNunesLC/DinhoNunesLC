@@ -3,7 +3,9 @@
 
 <img src="https://i.imghippo.com/files/Qvj3260Lw.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador">
 
-## 🛠️ Tecnologias e Ferramentas
+### 🛠️ Tecnologias e Ferramentas
+
+---
 
 <p align="left"> 
   <code><img title="Atom" alt="Atom" width="40" src="https://raw.githubusercontent.com/DinhoNunesLC/DinhoNunesLC/main/img/Atom.png"></code>
@@ -18,7 +20,9 @@
 
 ---
 
-## 🌍 Onde me encontrar
+### 🌍 Onde me encontrar
+
+---
 
 <p align="left">
   <a href="https://instagram.com/dinhonuneslc" target="_blank">
